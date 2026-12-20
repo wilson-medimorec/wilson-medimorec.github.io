@@ -13,11 +13,15 @@ listing:
     fields: [event-date, event-location, image, title, description]
 ---
 
+Lab meetings are open to all members of the lab, and attendance is expected for those who are actively involved in research projects. We will assign projects each semester and we will plan around your capacity and availability on a case-by-case basis.
 
+## 2026/2027 Schedule
+
+Since we are at capacity for UG lab members, we have moved the 26/27 schedule to the internal electronic lab notebook for the time being. We will review this in Semester 2 (2027).
 
 ## Meeting schedule for 2025/2026
 
-The meetings are open to all members of the lab, and attendance is expected for those who are actively involved in research projects. We will assign projects each semester and we will plan around your capacity and availability on a case-by-case basis.
+
 
 Time 2pm. Room: CL1.03 Themis
 
