@@ -1,0 +1,23 @@
+---
+title: "Dawid Poblocki"
+image: "../images/user.webp"
+role: doctoral
+programme: [gambling]
+#project: [afsg_sport]
+about: 
+  template: trestles
+  image-width: 10em
+  image-shape: round
+# listing:
+#    - id: badges
+#      contents: "../badges_awarded/lorraine_temple/*.jpg"
+#      template: ../badges.ejs
+#    - id : projects
+#      contents: "../projects/**"
+#      type: default
+#      include: 
+#        people: [lorraine_temple]
+#      fields: [title, description,funder]
+---
+
+Dawid Poblocki is a current Doctorate in Clinical Psychology Trainee. His thesis examines the role of dark flow states in understanding the link between depression and decision-making under risk (linked to gambling).

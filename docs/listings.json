@@ -17,6 +17,7 @@
       "/news/cobi_fnirs_0.10.html",
       "/projects/ukri_rer/ukri_rer.html",
       "/news/2025_review.html",
+      "/recruitment/challenge.html",
       "/publications/wilson2025.html",
       "/news/lab_schedule_sem1.html",
       "/news/tu_research_fair.html",
@@ -80,13 +81,15 @@
     "items": [
       "/people/chris/index.html",
       "/people/srdan/index.html",
+      "/people/dawid.html",
+      "/people/ella.html",
       "/people/ema.html",
-      "/people/jaya-priya.html",
-      "/people/lisa.html",
+      "/people/lorraine_temple.html",
       "/people/alana.html",
       "/people/davidm.html",
+      "/people/jaya-priya.html",
+      "/people/lisa.html",
       "/people/dia_nayun.html",
-      "/people/lorraine_temple.html",
       "/people/lucy_taylor.html",
       "/people/sophie_wegner.html"
     ]

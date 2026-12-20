@@ -1,6 +1,6 @@
 ---
 title: "Jaya Priya Naganathan"
-role: ra
+role: alumni
 #projects: [hypomania]
 image: "../images/jaya.jpg"
 programme: [gambling]
@@ -21,7 +21,10 @@ about:
   image-width: 10em
   image-shape: round
 ---
-I’m have recently completed a Master’s in Applied Psychology at Teesside University. I have a strong interest in the brain and behaviour. During my time at the lab, I have worked on several studies, including [hypomania and risk-taking](http://themindlab.uk/posters/hypomania_poster.pdf) behaviour. My goal is to pursue a PhD in the future. I am currently working as a research associate on the UKRI/AHRC funded gambling harms evidence review project.
+
+Jaya worked as a research associate on the UKRI/AHRC funded gambling harms evidence review project.
+
+Jaya completed a Master’s in Applied Psychology at Teesside University. She has a strong interest in the brain and behaviour. During her time at the lab, she worked on several studies, including [hypomania and risk-taking](http://mindresarchlab.org/posters/hypomania_poster.pdf) behaviour. Her goal is to pursue a PhD in the future. 
 
 ## Projects I have been involved in
 

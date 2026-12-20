@@ -1,8 +1,8 @@
 ---
 title: "Lorraine Temple"
 image: "../images/lorraine_temple.jpg"
-role: intern
-programme: [gambling]
+role: doctoral
+programme: [learnlang, gambling]
 project: [afsg_sport]
 about: 
   template: trestles
@@ -20,9 +20,11 @@ listing:
      fields: [title, description,funder]
 ---
 
-Lorraine currently works as a graduate intern in the lab, leading the 2026 intern team on the completion of their project work for the summer.
+Lorraine started her PhD in October 2026. Her project focuses on the role of co-occurence in reading and language learning for native and second language learners. 
 
-In 20025-2026, she worked as a research associate on the ASFG funded project which explores how social identification with sports groups predicts gambling behaviour. 
+Lorraine previously worked as a graduate intern in the lab, leading the 2026 intern team on the completion of their project work for the summer.
+
+In 2025-2026, she worked as a research associate on the ASFG funded project which explores how social identification with sports groups predicts gambling behaviour. 
 
 Priot to this, Lorraine contributed to several pieces of research including [metacognition](http://themindlab.uk/posters/metacog_poster.pdf) and [accent perception](http://themindlab.uk/posters/accent_poster.pdf). 
 

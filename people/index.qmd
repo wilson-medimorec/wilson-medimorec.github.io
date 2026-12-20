@@ -61,13 +61,13 @@ We update lab profiles each semester. If any information is out of date, please 
 ::: {#doctoral-researchers}
 :::
 
-### Research Associates
+<!-- ### Research Associates -->
 
-::: {#research-associates}
-:::
+<!-- ::: {#research-associates} -->
+<!-- ::: -->
 
 
-### Interns
+### Interns (Summer 2026)
 
 ::: {#intern}
 :::
@@ -80,8 +80,8 @@ Alumni of the lab include past UG, MSc, MRes, PhD students and research assistan
 :::
 
 
-### Volunteer Researchers
+<!-- ### Volunteer Researchers -->
 
-::: {#volunteer-researchers}
-:::
+<!-- ::: {#volunteer-researchers} -->
+<!-- ::: -->
 

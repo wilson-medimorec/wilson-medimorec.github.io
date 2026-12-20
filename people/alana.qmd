@@ -13,9 +13,15 @@ listing:
      template: ../badges.ejs
 ---
 
-Dr Alana Gadsby is a clinical psychologist who completed her doctoral thesis in the lab (2026). 
+Dr Alana Gadsby completed her doctoral thesis in the lab (2026). She is currently a Clinical Psychologist working in an Adult Community Mental Health Team in the NHS in York. 
 
-Her research focused on the cognitive and neural mechanisms underlying risk-taking behavior in hypomania. Her project focused on the potential moderating roles of executive function and working memory. She used functional near infrared spectroscopy to look at neural activation during risk-taking. 
+Her doctoral research focused on the cognitive and neural mechanisms underlying risk-taking behavior in hypomania. Her project focused on the potential moderating roles of executive function and working memory. She used functional near infrared spectroscopy to look at neural activation during risk-taking.
+
+Research interests include gambling behaviour, neurological mechanisms of decision-making, psychosis, bipolar disorders and developmental trauma. 
+
+ 
+
+ 
 
 ## Research Training
 

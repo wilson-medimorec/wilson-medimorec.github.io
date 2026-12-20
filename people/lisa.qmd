@@ -1,7 +1,7 @@
 ---
 title: "Lisa Cassidy"
 image: "../images/lisa.jpg"
-role: volunteer
+role: alumni
 programme: [langlearn]
 about: 
   template: trestles
@@ -10,4 +10,4 @@ about:
   image-shape: round
 ---
 
-My main goals are to work as a researcher in neuro/cognitive psychology fields, and contribute meaningfully to existing knowledge, perhaps making a few significant discoveries of my own.
+Lisa worked as a volunteer researcher across a number of lab studies. Her main goals are to work as a researcher in neuro/cognitive psychology fields, and contribute meaningfully to existing knowledge, perhaps making a few significant discoveries of my own.
