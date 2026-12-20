@@ -86,10 +86,10 @@ This programme adopts a multi-dimensional approach to gambling harms. Our struct
 ::: {#gambling-projects}
 :::
 
-## Researchers
+<!-- ## Researchers -->
 
-::: {#lab-members}
-:::
+<!-- ::: {#lab-members} -->
+<!-- ::: -->
 
 ## Doctoral Researchers
 
