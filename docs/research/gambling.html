@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-38ba0c6869bb93649f28117721847347.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-51193c33a7697fbab551bf2f4ec79880.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -87,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-image','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-image"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -97,12 +98,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -125,12 +120,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -153,12 +142,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -181,12 +164,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -209,12 +186,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -237,12 +208,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -265,12 +230,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -306,14 +265,14 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
     <div id="quarto-announcement" data-announcement-id="3c91e7ff5eab85a6243ec7e7e962013a" class="alert alert-primary hidden"><i class="bi bi-info-circle quarto-announcement-icon"></i><div class="quarto-announcement-content">
 <p>We are currently recruiting participants for research on campus. Click <a href="../recruitment/index.html">here</a> to learn more.</p>
 </div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
@@ -324,8 +283,7 @@ window.Quarto = {
     <span class="navbar-title">The MIND Research Lab</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -377,6 +335,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -385,7 +344,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -401,7 +360,7 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -439,21 +398,23 @@ window.Quarto = {
 <div id="listing-gambling-projects" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="cHJvamVjdCUyQ2Z1bmRpbmc=" data-listing-file-modified-sort="1789390466833" data-listing-reading-time-sort="3" data-listing-word-count-sort="458">
-<div class="thumbnail"><a href="../projects/afsg_sport/index.html" class="no-external">
+<div class="thumbnail"><a href="../projects/afsg_sport/index.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/afsg.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../projects/afsg_sport/index.html" class="no-external"><em>It’s part of the sport</em>: Exploring how social identification with sports groups predicts gambling behaviourand how people experience the normalisation of gambling with sports groups.</a>
+<a href="../projects/afsg_sport/index.html" class="no-external-icon"><em>It’s part of the sport</em>: Exploring how social identification with sports groups predicts gambling behaviourand how people experience the normalisation of gambling with sports groups.</a>
 </h3>
-<div class="delink listing-description"><a href="../projects/afsg_sport/index.html" class="no-external">
+<div class="listing-description">
+<a href="../projects/afsg_sport/index.html" class="no-external-icon">
 This project was funded by the Academic Forum for the Study of Gambling (AFSG), as part of their 2024-2025 funding round. It was led by Dr Christopher Wilson, with…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../projects/afsg_sport/index.html" class="no-external">
+<a href="../projects/afsg_sport/index.html" class="no-external-icon">
 <div class="metadata-value listing-funder">
 Funded by The Academic Forum for the Study of Gambling (AFSG)
 </div>
@@ -461,21 +422,23 @@ Funded by The Academic Forum for the Study of Gambling (AFSG)
 </div>
 </div>
 <div class="quarto-post image-right" data-index="1" data-categories="cHJvamVjdCUyQ2Z1bmRpbmc=" data-listing-file-modified-sort="1780652645000" data-listing-reading-time-sort="4" data-listing-word-count-sort="793">
-<div class="thumbnail"><a href="../projects/ukri_rer/index.html" class="no-external">
+<div class="thumbnail"><a href="../projects/ukri_rer/index.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/ahrc_logo.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../projects/ukri_rer/index.html" class="no-external">Sports engagement as a gateway activity to gambling activity: a systematic review and intersectional analysis of the compound vulnerabilities to gambling harm.</a>
+<a href="../projects/ukri_rer/index.html" class="no-external-icon">Sports engagement as a gateway activity to gambling activity: a systematic review and intersectional analysis of the compound vulnerabilities to gambling harm.</a>
 </h3>
-<div class="delink listing-description"><a href="../projects/ukri_rer/index.html" class="no-external">
+<div class="listing-description">
+<a href="../projects/ukri_rer/index.html" class="no-external-icon">
 This project examines how sports engagement can act as a gateway to gambling, and how different forms of vulnerability can combine to increase the risk of gambling-related…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../projects/ukri_rer/index.html" class="no-external">
+<a href="../projects/ukri_rer/index.html" class="no-external-icon">
 <div class="metadata-value listing-funder">
 Funded by The AHRC/UKRI
 </div>
@@ -490,32 +453,7 @@ Funded by The AHRC/UKRI
 <h2 class="anchored" data-anchor-id="researchers">Researchers</h2>
 <div id="listing-lab-members" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1780652788000" data-listing-reading-time-sort="1" data-listing-word-count-sort="71">
-<a href="../people/jaya-priya.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../images/jaya.jpg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Jaya Priya Naganathan
-</h5>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1780414454000" data-listing-reading-time-sort="1" data-listing-word-count-sort="68">
-<a href="../people/lorraine_temple.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../images/lorraine_temple.jpg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Lorraine Temple
-</h5>
-</div>
-</div></a>
-</div>
+
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -524,8 +462,34 @@ Lorraine Temple
 <h2 class="anchored" data-anchor-id="doctoral-researchers">Doctoral Researchers</h2>
 <div id="listing-doctoral-researchers" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1762699152000" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
-<a href="../people/ema.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797760125321" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
+<a href="../people/dawid.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/user.webp" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Dawid Poblocki
+</h5>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1797760133467" data-listing-reading-time-sort="1" data-listing-word-count-sort="34">
+<a href="../people/ella.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/user.webp" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Ella Gabrielle
+</h5>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1762699152000" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
+<a href="../people/ema.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../images/user.webp" class="thumbnail-image card-img" style="height: 150px;">
@@ -546,21 +510,21 @@ Ema Abir
 <div id="listing-recent-publications" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="cHVibGljYXRpb25zJTJDbmV3cw==" data-listing-file-modified-sort="1762961644000" data-listing-reading-time-sort="1" data-listing-word-count-sort="176">
-<div class="thumbnail"><a href="../publications/wilson2025.html" class="no-external">
+<div class="thumbnail"><a href="../publications/wilson2025.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/brain.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../publications/wilson2025.html" class="no-external">New research paper looks at how construal, numeracy and financial literacy predict brain activity during gambling decisions</a>
+<a href="../publications/wilson2025.html" class="no-external-icon">New research paper looks at how construal, numeracy and financial literacy predict brain activity during gambling decisions</a>
 </h3>
 <div class="listing-subtitle">
-<a href="../publications/wilson2025.html" class="no-external">Neurological and behavioural correlates of construal in economic decision-making under cognitive load</a>
+<a href="../publications/wilson2025.html" class="no-external-icon">Neurological and behavioural correlates of construal in economic decision-making under cognitive load</a>
 </div>
 </div>
 <div class="metadata">
-<a href="../publications/wilson2025.html" class="no-external">
+<a href="../publications/wilson2025.html" class="no-external-icon">
 <div class="metadata-value listing-journal_name">
 Behavioural Brain Research
 </div>
@@ -576,21 +540,23 @@ Behavioural Brain Research
 <div id="listing-news" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="bmV3cw==" data-listing-file-modified-sort="1782916881000" data-listing-reading-time-sort="2" data-listing-word-count-sort="315">
-<div class="thumbnail"><a href="../news/gh_research_event_2026.html" class="no-external">
+<div class="thumbnail"><a href="../news/gh_research_event_2026.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/event_2026/chris.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../news/gh_research_event_2026.html" class="no-external">Report: Pathways from sports engagement to gambling harms research engagement event</a>
+<a href="../news/gh_research_event_2026.html" class="no-external-icon">Report: Pathways from sports engagement to gambling harms research engagement event</a>
 </h3>
-<div class="delink listing-description"><a href="../news/gh_research_event_2026.html" class="no-external">
+<div class="listing-description">
+<a href="../news/gh_research_event_2026.html" class="no-external-icon">
 On Friday June 26th 2026, we brought together 40 practitioners, clinicians, lived experience experts and researchers to share their insights and experiences on the links…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../news/gh_research_event_2026.html" class="no-external">
+<a href="../news/gh_research_event_2026.html" class="no-external-icon">
 <div class="metadata-value listing-news-date">
 2026-06-30
 </div>
@@ -606,21 +572,23 @@ On Friday June 26th 2026, we brought together 40 practitioners, clinicians, live
 <div id="listing-events" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="dGFsa3MlMkNldmVudHMlMkNuZXdz" data-listing-file-modified-sort="1782914732000" data-listing-reading-time-sort="2" data-listing-word-count-sort="262">
-<div class="thumbnail"><a href="../events/gambling_summit.html" class="no-external">
+<div class="thumbnail"><a href="../events/gambling_summit.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/riverside.jpeg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../events/gambling_summit.html" class="no-external">Research engagement event: pathways from sports engagement to gambling harms</a>
+<a href="../events/gambling_summit.html" class="no-external-icon">Research engagement event: pathways from sports engagement to gambling harms</a>
 </h3>
-<div class="delink listing-description"><a href="../events/gambling_summit.html" class="no-external">
+<div class="listing-description">
+<a href="../events/gambling_summit.html" class="no-external-icon">
 The MIND Lab is hosting a research engagement event on the 26th June 2026 at the Riverside Stadium in Middlesbrough, which will bring together stakeholders and researchers…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../events/gambling_summit.html" class="no-external">
+<a href="../events/gambling_summit.html" class="no-external-icon">
 <div class="metadata-value listing-event-date">
 2026-06-26
 </div>
@@ -631,21 +599,23 @@ Riverside Stadium, Middlesbrough
 </div>
 </div>
 <div class="quarto-post image-right" data-index="1" data-categories="dGFsa3M=" data-listing-file-modified-sort="1766069988000" data-listing-reading-time-sort="2" data-listing-word-count-sort="300">
-<div class="thumbnail"><a href="../events/chris_talk_25.html" class="no-external">
+<div class="thumbnail"><a href="../events/chris_talk_25.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/gambling_sport.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../events/chris_talk_25.html" class="no-external">Research Talk: “The Cognitive Neuroscience of Risk and Gambling Behaviour: A multidimensional approach to understanding Gambling Harms”</a>
+<a href="../events/chris_talk_25.html" class="no-external-icon">Research Talk: “The Cognitive Neuroscience of Risk and Gambling Behaviour: A multidimensional approach to understanding Gambling Harms”</a>
 </h3>
-<div class="delink listing-description"><a href="../events/chris_talk_25.html" class="no-external">
+<div class="listing-description">
+<a href="../events/chris_talk_25.html" class="no-external-icon">
 Dr Christopher Wilson will be delivering a talk on 26th November 2025 at 2:00 PM in CL1.06. The talk will outline the programme of research currently being conducted the The…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../events/chris_talk_25.html" class="no-external">
+<a href="../events/chris_talk_25.html" class="no-external-icon">
 <div class="metadata-value listing-event-date">
 2025-11-26
 </div>
@@ -656,21 +626,23 @@ CL1.06 Themis Building, Teesside University
 </div>
 </div>
 <div class="quarto-post image-right" data-index="2" data-categories="Y29uZmVyZW5jZXMlMkNwb3N0ZXJzJTJDdGFsa3M=" data-listing-date-sort="1750719600000" data-listing-file-modified-sort="1780413786000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="104">
-<div class="thumbnail"><a href="../events/tu_research_fair.html" class="no-external">
+<div class="thumbnail"><a href="../events/tu_research_fair.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/poster1.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../events/tu_research_fair.html" class="no-external">MIND Lab @ Teesside University Research Fair</a>
+<a href="../events/tu_research_fair.html" class="no-external-icon">MIND Lab @ Teesside University Research Fair</a>
 </h3>
-<div class="delink listing-description"><a href="../events/tu_research_fair.html" class="no-external">
+<div class="listing-description">
+<a href="../events/tu_research_fair.html" class="no-external-icon">
 This event is part of the Teesside University Research Fair, showcasing research and impact in creative ways and explore research happening at Teesside and with our…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../events/tu_research_fair.html" class="no-external">
+<a href="../events/tu_research_fair.html" class="no-external-icon">
 <div class="metadata-value listing-event-date">
 2025-06-24
 </div>
@@ -688,8 +660,8 @@ The Hub exhibition space, SU Building
 <h2 class="anchored" data-anchor-id="alumni">Alumni</h2>
 <div id="listing-alumni" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1777043623000" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
-<a href="../people/alana.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797760624876" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
+<a href="../people/alana.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../images/alana.jpg" class="thumbnail-image card-img" style="height: 150px;">
@@ -698,14 +670,14 @@ The Hub exhibition space, SU Building
 <h5 class="no-anchor card-title listing-title">
 Dr Alana Gadsby
 </h5>
-<div class="card-text listing-description delink">
-Dr Alana Gadsby is a clinical psychologist who completed her doctoral thesis in the lab (2026).
+<div class="card-text listing-description">
+Dr Alana Gadsby completed her doctoral thesis in the lab (2026). She is currently a Clinical Psychologist working in an Adult Community Mental Health Team in the NHS in York.
 </div>
 </div>
 </div></a>
 </div>
 <div class="g-col-1" data-index="1" data-listing-file-modified-sort="1776855660000" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
-<a href="../people/davidm.html" class="quarto-grid-link">
+<a href="../people/davidm.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../images/davidm.jpeg" class="thumbnail-image card-img" style="height: 150px;">
@@ -714,8 +686,24 @@ Dr Alana Gadsby is a clinical psychologist who completed her doctoral thesis in 
 <h5 class="no-anchor card-title listing-title">
 Dr David Minchella
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 Dr David Minchella is a Specialist Clinical Psychologist at Durham, Tees Valley and Forensic Care Group.
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1797760255619" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
+<a href="../people/jaya-priya.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/jaya.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Jaya Priya Naganathan
+</h5>
+<div class="card-text listing-description">
+Jaya worked as a research associate on the UKRI/AHRC funded gambling harms evidence review project.
 </div>
 </div>
 </div></a>
@@ -809,7 +797,8 @@ Dr David Minchella is a Specialist Clinical Psychologist at Durham, Tees Valley 
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -818,8 +807,69 @@ Dr David Minchella is a Specialist Clinical Psychologist at Durham, Tees Valley 
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -833,6 +883,7 @@ Dr David Minchella is a Specialist Clinical Psychologist at Durham, Tees Valley 
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -995,44 +1046,54 @@ Dr David Minchella is a Specialist Clinical Psychologist at Durham, Tees Valley 
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1130,6 +1191,9 @@ Dr David Minchella is a Specialist Clinical Psychologist at Durham, Tees Valley 
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

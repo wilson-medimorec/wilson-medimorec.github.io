@@ -2,7 +2,7 @@
 title: "Lorraine Temple"
 image: "../images/lorraine_temple.jpg"
 role: doctoral
-programme: [learnlang, gambling]
+programme: [learnlang]
 project: [afsg_sport]
 about: 
   template: trestles
