@@ -1,6 +1,6 @@
 ---
 title: "Christopher Wilson"
-image: "../../images/chris.webp"
+image: "../../images/chris_wilson_photo_head.jpg"
 role: director
 programme: [gambling]
 project: [afsg_sport, ukri_rer]
