@@ -10,6 +10,9 @@ about:
   image-width: 10em
   image-shape: round
   links:
+    - icon: person-bounding-box
+      text: Full Profile
+      href: https://research.tees.ac.uk/en/persons/chris-wilson/
     - icon: google
       text: Google Scholar
       href: https://scholar.google.com/citations?user=kmI2DNgAAAAJ&hl=en
@@ -22,7 +25,7 @@ about:
 ---
 
 ::: {#hero-heading}
-I am an Associate Professor in the Department of Psychology at Teesside University. I am a founder and lead of The MIND Lab.
+I am an Associate Professor (Research) in the Department of Psychology at Teesside University. I am a founder and lead of The MIND Lab.
 
 My primary research programme is focused on understanding and reducing gambling-related harm. I apply cognitive neuroscience and neuroeconomic approaches to investigate the real-world factors that influence risky decision-making.
 
