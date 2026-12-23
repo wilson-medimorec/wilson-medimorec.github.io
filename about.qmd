@@ -1,7 +1,22 @@
 ---
-title: "About our lab"
+title: "About the Lab"
 ---
 
-The Wilson-Medimorec MIND Research Lab is a collaborative research group co-led by Dr Christopher wilson and Dr Srdan Medmiorec, who are based within the Department of Psychology at Teesside University.
+The Wilson-Medimorec MIND Research Lab is a collaborative research group co-led by Dr Christopher Wilson and Dr Srdan Medimorec, based in the Department of Psychology at Teesside University.
 
-Established in 2024, the group serves as the central hub for the research programmes, grants, and outputs led by Principal Investigators Dr. Christopher Wilson and Dr. Srdan Medimorec. By pooling our resources and expertise, we  provide a structured and focused research environment for our students, supervisees and collaborators.
+Founded in November 2024, the group serves as the central hub for the research programmes, grants, and outputs led by Principal Investigators Dr Christopher Wilson and Dr Srdan Medimorec. By pooling our resources and expertise, we provide a structured and focused research environment for our students, supervisees and collaborators.
+
+## Research programmes
+
+- [The Cognitive Neuroscience of Risk and Gambling Harms](research/gambling.qmd), led by Dr Christopher Wilson
+- [Language, Learning and Metacognition](research/langlearn.qmd), led by Dr Srdan Medimorec
+
+Externally funded projects are listed on the [homepage](index.qmd#recent-funded-projects). Lab activity is reported in [Lab News](news/index.qmd).
+
+## People and training
+
+Current lab members, doctoral researchers, interns and alumni are listed on the [People](people/index.qmd) page. Research training, including our training badges, is described on the [Training](training/index.qmd) page, and our methods and software on the [Methods and Tools](tools/index.qmd) page.
+
+## Contact and participation
+
+External collaborators and organisations should contact the relevant programme lead via their profile on the [People](people/index.qmd) page. Information for prospective lab members is in the [Lab Manual](info/lab_manual.qmd). Information for research participants is on the [Research Participation](recruitment/index.qmd) page.

@@ -1,0 +1,14 @@
+---
+title: "Lab News"
+listing:
+  - id: news-archive
+    contents: "../news/*qmd"
+    type: default
+    sort: "news-date desc"
+    fields: [news-date, image, title, description]
+    exclude:
+      filename: ["index.qmd"]
+---
+
+::: {#news-archive}
+:::

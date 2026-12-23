@@ -4,23 +4,39 @@ image: "../../images/metacognition1.jpg"
 sidebar: false
 toc: true
 listing:
-  - id: lab-members
-    contents: "../people/*qmd"
+  - id: langlearn-projects
+    contents: "../projects/**"
+    type: default
+    fields: [image, title, description]
+    include:
+      programme: langlearn
+      categories: project
+  - id: programme-lead
+    contents: "../people/**"
     type: grid
     fields: [image, title]
     include:
       programme: langlearn
+      role: director
+  - id: doctoral-researchers
+    contents: "../people/**"
+    type: grid
+    fields: [image, title]
+    include:
+      programme: langlearn
+      role: doctoral
+  - id: alumni
+    contents: "../people/**"
+    type: grid
+    fields: [image, title, description]
+    include:
+      programme: langlearn
+      role: alumni
   - id: talks
     contents: "../events/*qmd"
     type: default
+    sort: "event-date desc"
     fields: [event-date, event-location, image, title, description]
-    include:
-      programme: langlearn
-      categories: talks
-  - id: langlearn-projects
-    contents: "../projects/*qmd"
-    type: default
-    fields: [image, title, description]
     include:
       programme: langlearn
 ---
@@ -37,34 +53,29 @@ Our work is organised into three primary themes:
 - Learning & Individual Differences: Examining the underlying mechanisms and individual differences (especially working memory capacity) that predict how people learn (e.g., implicit sequence learning) and perform on complex cognitive tasks.
 
 
-## Projects
+## Current Projects
 
 ::: {#langlearn-projects}
 :::
 
-<!-- ## Recent Publications -->
+## People
 
-<!-- ::: {#recent-publications} -->
-<!-- ::: -->
+### Programme Lead
 
-## Talks
+::: {#programme-lead}
+:::
+
+### Doctoral Researchers
+
+::: {#doctoral-researchers}
+:::
+
+### Alumni
+
+::: {#alumni}
+:::
+
+## Talks and Events
 
 ::: {#talks}
 :::
-
-<!-- ## Doctoral Students -->
-
-<!-- ::: {#doctoral-researchers} -->
-<!-- ::: -->
-
-<!-- ## Research Associates -->
-
-<!-- ::: {#ra} -->
-<!-- ::: -->
-
-## Lab members involved in this research programme
-
-::: {#lab-members}
-:::
-
-

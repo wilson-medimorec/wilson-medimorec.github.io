@@ -32,10 +32,6 @@
 }
 
 /* other quarto variables */
-:root {
-  --quarto-font-monospace: IBM Plex Mono;
-}
-
 /* syntax highlight based on Pandoc's rules */
 pre > code.sourceCode > span {
   color: #003B4F;
@@ -233,4 +229,4 @@ code span.wa {
   content: "</";
 }
 
-/*# sourceMappingURL=a544cbef91fc699874d09a02bfa1c2f0.css.map */
+/*# sourceMappingURL=e102edfca22929cb6510cddc82a27871.css.map */

@@ -1,5 +1,8 @@
 /* css styles */
 
+/* Font import must come before other rules (browsers drop a late @import). */
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
 :root {
     /* 1. The Standard Link Color (Midnight Navy) */
     --bs-link-color: #003366; 
@@ -17,9 +20,6 @@
     --bs-link-hover-color-rgb: 0, 86, 179;
 }
 
-
-@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
 .navbar-logo {
     max-height: 50px;
     width: auto;
@@ -32,7 +32,7 @@ p {
   font-style: normal;
 }
 
-h1 h2 h3 h4 h5 h6 {
+h1, h2, h3, h4, h5, h6 {
   font-family: "Atkinson Hyperlegible", sans-serif;
   font-weight: 700;
   font-style: normal;
@@ -59,7 +59,7 @@ p.italic {
 .white_head {
   background-color: rgba(211, 211, 211, 0.5); 
   color: white;
-  shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
 
 .row {
@@ -237,4 +237,83 @@ img.thumbnail-image {
 }
 .medium-gallery img:hover {
   transform: scale(1.02);
+}
+
+/* --- Mockup additions: namespaced homepage / programme components --- */
+/* Deliberately plain: spacing and typography only, no gradients or cards-with-shadows. */
+
+/* Two programme panels on the homepage (replaces inline .column styles in index.qmd) */
+.mind-programme-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+.mind-programme-card {
+  border-top: 3px solid #003366;
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+/* Push the button paragraph to the foot of the card so buttons align
+   even when the two cards' text differs in length. */
+.mind-programme-card > :last-child {
+  margin-top: auto;
+}
+/* Quarto's heading-anchor icon clutters card titles. */
+.mind-programme-card h3 .anchorjs-link {
+  display: none;
+}
+/* Grid listing cards: never show the raw field-name label for dates. */
+.quarto-grid-item tr:has(td.news-date) td:first-child {
+  display: none;
+}
+.quarto-grid-item td.news-date {
+  color: #6c757d;
+  font-size: 0.85rem;
+  padding-left: 0;
+}
+.mind-programme-card h3 {
+  margin-top: 0;
+}
+.mind-programme-lead {
+  color: #4a4a4a;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+@media (max-width: 767px) {
+  .mind-programme-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Section spacing on homepage / programme pages */
+.mind-section {
+  margin-top: 2.5rem;
+}
+.mind-section-intro {
+  color: #4a4a4a;
+  margin-bottom: 1rem;
+}
+
+/* Funded-project / status line in listings (funder + status custom fields) */
+.listing-funder,
+.listing-status {
+  font-size: 0.9rem;
+  color: #003366;
+  font-weight: 600;
+}
+.listing-status {
+  color: #4a4a4a;
+  font-weight: 400;
+}
+
+/* Demoted publications block at the foot of programme pages */
+.mind-selected-publications {
+  font-size: 0.95rem;
+  color: #4a4a4a;
+}
+.mind-selected-publications h2 {
+  font-size: 1.25rem;
+  color: #4a4a4a;
 }

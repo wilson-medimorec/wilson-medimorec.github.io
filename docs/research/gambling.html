@@ -79,28 +79,6 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-lab-members .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-image"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-lab-members'] = new List('listing-lab-members', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-gambling-projects .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -115,6 +93,28 @@ ul.task-list li input[type="checkbox"] {
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-gambling-projects'] = new List('listing-gambling-projects', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-programme-lead .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-programme-lead'] = new List('listing-programme-lead', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -167,20 +167,20 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-recent-publications .list');
+    const listingTargetEl = window.document.querySelector('#listing-news .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-journal_name','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-news-date','listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
       searchColumns: ["listing-title","listing-author","listing-subtitle","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-recent-publications'] = new List('listing-recent-publications', options);
+    window['quarto-listings']['listing-news'] = new List('listing-news', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -211,20 +211,20 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-news .list');
+    const listingTargetEl = window.document.querySelector('#listing-recent-publications .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-news-date','listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-journal_name','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
       searchColumns: ["listing-title","listing-author","listing-subtitle","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-news'] = new List('listing-news', options);
+    window['quarto-listings']['listing-recent-publications'] = new List('listing-recent-publications', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -269,9 +269,6 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <div id="quarto-announcement" data-announcement-id="3c91e7ff5eab85a6243ec7e7e962013a" class="alert alert-primary hidden"><i class="bi bi-info-circle quarto-announcement-icon"></i><div class="quarto-announcement-content">
-<p>We are currently recruiting participants for research on campus. Click <a href="../recruitment/index.html">here</a> to learn more.</p>
-</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
@@ -292,14 +289,6 @@ window.Quarto = {
     <a class="nav-link" href="../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../info/lab_schedule.html"> 
-<span class="menu-text">Events and Meetings</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../info/lab_manual.html"> 
-<span class="menu-text">Lab Manual</span></a>
-  </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Research</span>
@@ -313,12 +302,12 @@ window.Quarto = {
     <a class="dropdown-item" href="../research/langlearn.html">
  <span class="dropdown-text">Language Learning and Metacognition Programme</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../tools/index.html">
+ <span class="dropdown-text">Methods and Tools</span></a>
+  </li>  
     </ul>
   </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../tools/index.html"> 
-<span class="menu-text">Tools</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link" href="../people/"> 
 <span class="menu-text">People</span></a>
@@ -326,6 +315,14 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="../training/index.html"> 
 <span class="menu-text">Training</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../news/index.html"> 
+<span class="menu-text">Lab News</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../recruitment/index.html"> 
@@ -349,12 +346,16 @@ window.Quarto = {
    
   <ul>
   <li><a href="#research-programme-overview" id="toc-research-programme-overview" class="nav-link active" data-scroll-target="#research-programme-overview">Research Programme Overview</a></li>
-  <li><a href="#projects" id="toc-projects" class="nav-link" data-scroll-target="#projects">Projects</a></li>
+  <li><a href="#funded-projects" id="toc-funded-projects" class="nav-link" data-scroll-target="#funded-projects">Funded Projects</a></li>
+  <li><a href="#people" id="toc-people" class="nav-link" data-scroll-target="#people">People</a>
+  <ul class="collapse">
+  <li><a href="#programme-lead" id="toc-programme-lead" class="nav-link" data-scroll-target="#programme-lead">Programme Lead</a></li>
   <li><a href="#doctoral-researchers" id="toc-doctoral-researchers" class="nav-link" data-scroll-target="#doctoral-researchers">Doctoral Researchers</a></li>
-  <li><a href="#recent-publications" id="toc-recent-publications" class="nav-link" data-scroll-target="#recent-publications">Recent Publications</a></li>
-  <li><a href="#news" id="toc-news" class="nav-link" data-scroll-target="#news">News</a></li>
-  <li><a href="#events" id="toc-events" class="nav-link" data-scroll-target="#events">Events</a></li>
   <li><a href="#alumni" id="toc-alumni" class="nav-link" data-scroll-target="#alumni">Alumni</a></li>
+  </ul></li>
+  <li><a href="#news" id="toc-news" class="nav-link" data-scroll-target="#news">News</a></li>
+  <li><a href="#recent-talks-and-events" id="toc-recent-talks-and-events" class="nav-link" data-scroll-target="#recent-talks-and-events">Recent Talks and Events</a></li>
+  <li><a href="#selected-publications" id="toc-selected-publications" class="nav-link" data-scroll-target="#selected-publications">Selected Publications</a></li>
   </ul>
 </nav>
     </div>
@@ -392,8 +393,8 @@ window.Quarto = {
 </ul>
 <p><img src="../images/gambling_research_prog1.png" class="img-fluid"></p>
 </section>
-<section id="projects" class="level2">
-<h2 class="anchored" data-anchor-id="projects">Projects</h2>
+<section id="funded-projects" class="level2">
+<h2 class="anchored" data-anchor-id="funded-projects">Funded Projects</h2>
 <div id="listing-gambling-projects" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="cHJvamVjdCUyQ2Z1bmRpbmc=" data-listing-file-modified-sort="1789390466833" data-listing-reading-time-sort="3" data-listing-word-count-sort="458">
@@ -447,12 +448,32 @@ Funded by The AHRC/UKRI
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-<!-- ## Researchers -->
-<!-- ::: {#lab-members} -->
-<!-- ::: -->
 </section>
-<section id="doctoral-researchers" class="level2">
-<h2 class="anchored" data-anchor-id="doctoral-researchers">Doctoral Researchers</h2>
+<section id="people" class="level2">
+<h2 class="anchored" data-anchor-id="people">People</h2>
+<section id="programme-lead" class="level3">
+<h3 class="anchored" data-anchor-id="programme-lead">Programme Lead</h3>
+<div id="listing-programme-lead" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797761470973" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
+<a href="../people/chris/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/chris_wilson_photo_head.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Christopher Wilson
+</h5>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="doctoral-researchers" class="level3">
+<h3 class="anchored" data-anchor-id="doctoral-researchers">Doctoral Researchers</h3>
 <div id="listing-doctoral-researchers" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
 <div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797760125321" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
@@ -498,35 +519,62 @@ Ema Abir
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<section id="recent-publications" class="level2">
-<h2 class="anchored" data-anchor-id="recent-publications">Recent Publications</h2>
-<div id="listing-recent-publications" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="cHVibGljYXRpb25zJTJDbmV3cw==" data-listing-file-modified-sort="1762961644000" data-listing-reading-time-sort="1" data-listing-word-count-sort="176">
-<div class="thumbnail"><a href="../publications/wilson2025.html" class="no-external-icon">
-
-<img loading="lazy" src="../images/brain.jpg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../publications/wilson2025.html" class="no-external-icon">New research paper looks at how construal, numeracy and financial literacy predict brain activity during gambling decisions</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../publications/wilson2025.html" class="no-external-icon">Neurological and behavioural correlates of construal in economic decision-making under cognitive load</a>
+<section id="alumni" class="level3">
+<h3 class="anchored" data-anchor-id="alumni">Alumni</h3>
+<div id="listing-alumni" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797760624876" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
+<a href="../people/alana.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/alana.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Dr Alana Gadsby
+</h5>
+<div class="card-text listing-description">
+Dr Alana Gadsby completed her doctoral thesis in the lab (2026). She is currently a Clinical Psychologist working in an Adult Community Mental Health Team in the NHS in York.
 </div>
 </div>
-<div class="metadata">
-<a href="../publications/wilson2025.html" class="no-external-icon">
-<div class="metadata-value listing-journal_name">
-Behavioural Brain Research
+</div></a>
 </div>
-</a>
+<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1776855660000" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
+<a href="../people/davidm.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/davidm.jpeg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Dr David Minchella
+</h5>
+<div class="card-text listing-description">
+Dr David Minchella is a Specialist Clinical Psychologist at Durham, Tees Valley and Forensic Care Group.
 </div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1797760255619" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
+<a href="../people/jaya-priya.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/jaya.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Jaya Priya Naganathan
+</h5>
+<div class="card-text listing-description">
+Jaya worked as a research associate on the UKRI/AHRC funded gambling harms evidence review project.
+</div>
+</div>
+</div></a>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
+</section>
 </section>
 <section id="news" class="level2">
 <h2 class="anchored" data-anchor-id="news">News</h2>
@@ -560,8 +608,8 @@ On Friday June 26th 2026, we brought together 40 practitioners, clinicians, live
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<section id="events" class="level2">
-<h2 class="anchored" data-anchor-id="events">Events</h2>
+<section id="recent-talks-and-events" class="level2">
+<h2 class="anchored" data-anchor-id="recent-talks-and-events">Recent Talks and Events</h2>
 <div id="listing-events" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="dGFsa3MlMkNldmVudHMlMkNuZXdz" data-listing-file-modified-sort="1782914732000" data-listing-reading-time-sort="2" data-listing-word-count-sort="262">
@@ -649,73 +697,37 @@ The Hub exhibition space, SU Building
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<section id="alumni" class="level2">
-<h2 class="anchored" data-anchor-id="alumni">Alumni</h2>
-<div id="listing-alumni" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797760624876" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
-<a href="../people/alana.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../images/alana.jpg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Dr Alana Gadsby
-</h5>
-<div class="card-text listing-description">
-Dr Alana Gadsby completed her doctoral thesis in the lab (2026). She is currently a Clinical Psychologist working in an Adult Community Mental Health Team in the NHS in York.
+<section id="selected-publications" class="level2 mind-selected-publications">
+<h2 class="anchored" data-anchor-id="selected-publications">Selected Publications</h2>
+<div id="listing-recent-publications" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="cHVibGljYXRpb25zJTJDbmV3cw==" data-listing-file-modified-sort="1762961644000" data-listing-reading-time-sort="1" data-listing-word-count-sort="176">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../publications/wilson2025.html" class="no-external-icon">New research paper looks at how construal, numeracy and financial literacy predict brain activity during gambling decisions</a>
+</h3>
+<div class="listing-subtitle">
+<a href="../publications/wilson2025.html" class="no-external-icon">Neurological and behavioural correlates of construal in economic decision-making under cognitive load</a>
 </div>
 </div>
-</div></a>
+<div class="metadata">
+<a href="../publications/wilson2025.html" class="no-external-icon">
+<div class="metadata-value listing-journal_name">
+Behavioural Brain Research
 </div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1776855660000" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
-<a href="../people/davidm.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../images/davidm.jpeg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Dr David Minchella
-</h5>
-<div class="card-text listing-description">
-Dr David Minchella is a Specialist Clinical Psychologist at Durham, Tees Valley and Forensic Care Group.
+</a>
 </div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1797760255619" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
-<a href="../people/jaya-priya.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../images/jaya.jpg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Jaya Priya Naganathan
-</h5>
-<div class="card-text listing-description">
-Jaya worked as a research associate on the UKRI/AHRC funded gambling harms evidence review project.
-</div>
-</div>
-</div></a>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-
-
-
 </section>
 
-<div class="quarto-listing quarto-listing-container-grid" id="listing-lab-members">
-<div class="list grid quarto-listing-cols-3">
 
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div><div class="nav-footer">
-<a href="../about.html">The Wilson-Medimorec MIND Research Lab</a>
+
+
+<div class="nav-footer">
+<a href="../about.html">The Wilson-Medimorec MIND Research Lab</a> · <a href="../info/lab_manual.html">Lab Manual</a> · <a href="../info/lab_schedule.html">Lab Schedule</a> · <a href="../recruitment/index.html">Research Participation</a>
 </div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

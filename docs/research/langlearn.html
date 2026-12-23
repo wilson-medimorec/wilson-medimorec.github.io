@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-38ba0c6869bb93649f28117721847347.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-51193c33a7697fbab551bf2f4ec79880.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,7 +79,29 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-lab-members .list');
+    const listingTargetEl = window.document.querySelector('#listing-langlearn-projects .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-langlearn-projects'] = new List('listing-langlearn-projects', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-programme-lead .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -91,18 +114,56 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-lab-members'] = new List('listing-lab-members', options);
+    window['quarto-listings']['listing-programme-lead'] = new List('listing-programme-lead', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
   });
+  
 
-  window.addEventListener('hashchange',() => {
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-doctoral-researchers .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-doctoral-researchers'] = new List('listing-doctoral-researchers', options);
+
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
-  })
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-alumni .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-alumni'] = new List('listing-alumni', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -125,40 +186,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-langlearn-projects .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-langlearn-projects'] = new List('listing-langlearn-projects', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -194,14 +221,11 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <div id="quarto-announcement" data-announcement-id="3c91e7ff5eab85a6243ec7e7e962013a" class="alert alert-primary hidden"><i class="bi bi-info-circle quarto-announcement-icon"></i><div class="quarto-announcement-content">
-<p>We are currently recruiting participants for research on campus. Click <a href="../recruitment/index.html">here</a> to learn more.</p>
-</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
@@ -212,8 +236,7 @@ window.Quarto = {
     <span class="navbar-title">The MIND Research Lab</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -221,14 +244,6 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="../index.html"> 
 <span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../info/lab_schedule.html"> 
-<span class="menu-text">Events and Meetings</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../info/lab_manual.html"> 
-<span class="menu-text">Lab Manual</span></a>
   </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
@@ -243,12 +258,12 @@ window.Quarto = {
     <a class="dropdown-item" href="../research/langlearn.html">
  <span class="dropdown-text">Language Learning and Metacognition Programme</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../tools/index.html">
+ <span class="dropdown-text">Methods and Tools</span></a>
+  </li>  
     </ul>
   </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../tools/index.html"> 
-<span class="menu-text">Tools</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link" href="../people/"> 
 <span class="menu-text">People</span></a>
@@ -258,6 +273,14 @@ window.Quarto = {
 <span class="menu-text">Training</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../news/index.html"> 
+<span class="menu-text">Lab News</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../recruitment/index.html"> 
 <span class="menu-text">Research Participation</span></a>
   </li>  
@@ -265,6 +288,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -273,18 +297,23 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#projects" id="toc-projects" class="nav-link active" data-scroll-target="#projects">Projects</a></li>
-  <li><a href="#talks" id="toc-talks" class="nav-link" data-scroll-target="#talks">Talks</a></li>
-  <li><a href="#lab-members-involved-in-this-research-programme" id="toc-lab-members-involved-in-this-research-programme" class="nav-link" data-scroll-target="#lab-members-involved-in-this-research-programme">Lab members involved in this research programme</a></li>
+  <li><a href="#current-projects" id="toc-current-projects" class="nav-link active" data-scroll-target="#current-projects">Current Projects</a></li>
+  <li><a href="#people" id="toc-people" class="nav-link" data-scroll-target="#people">People</a>
+  <ul class="collapse">
+  <li><a href="#programme-lead" id="toc-programme-lead" class="nav-link" data-scroll-target="#programme-lead">Programme Lead</a></li>
+  <li><a href="#doctoral-researchers" id="toc-doctoral-researchers" class="nav-link" data-scroll-target="#doctoral-researchers">Doctoral Researchers</a></li>
+  <li><a href="#alumni" id="toc-alumni" class="nav-link" data-scroll-target="#alumni">Alumni</a></li>
+  </ul></li>
+  <li><a href="#talks-and-events" id="toc-talks-and-events" class="nav-link" data-scroll-target="#talks-and-events">Talks and Events</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -312,75 +341,145 @@ window.Quarto = {
 <li><p>Language &amp; Communication: Understanding the cognitive processes that shape language use and perception. This includes work on verbal fluency (examining the interplay of memory, vocabulary, and age in language production) and speech perception (e.g., why foreign-accented speech is processed differently).</p></li>
 <li><p>Learning &amp; Individual Differences: Examining the underlying mechanisms and individual differences (especially working memory capacity) that predict how people learn (e.g., implicit sequence learning) and perform on complex cognitive tasks.</p></li>
 </ul>
-<section id="projects" class="level2">
-<h2 class="anchored" data-anchor-id="projects">Projects</h2>
+<section id="current-projects" class="level2">
+<h2 class="anchored" data-anchor-id="current-projects">Current Projects</h2>
 <div id="listing-langlearn-projects" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="cHJvamVjdA==" data-listing-file-modified-sort="1762941673000" data-listing-reading-time-sort="1" data-listing-word-count-sort="92">
-<div class="thumbnail"><a href="../projects/accent.html" class="no-external">
+<div class="thumbnail"><a href="../projects/accent.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/accent.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../projects/accent.html" class="no-external">Is non-native speech processed in less detail and, if so, why?</a>
+<a href="../projects/accent.html" class="no-external-icon">Is non-native speech processed in less detail and, if so, why?</a>
 </h3>
-<div class="delink listing-description"><a href="../projects/accent.html" class="no-external">
+<div class="listing-description">
+<a href="../projects/accent.html" class="no-external-icon">
 In the current series of experiments, we seek to understand why foreign-accented speech is processed in less detail compared to native-accented speech.
-</a></div>
-</div>
-<div class="metadata">
-<a href="../projects/accent.html" class="no-external">
 </a>
 </div>
 </div>
+<div class="metadata">
+
+</div>
+</div>
 <div class="quarto-post image-right" data-index="1" data-categories="cHJvamVjdA==" data-listing-file-modified-sort="1762941668000" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
-<div class="thumbnail"><a href="../projects/metacognition.html" class="no-external">
+<div class="thumbnail"><a href="../projects/metacognition.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/metacognition.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../projects/metacognition.html" class="no-external">Metacognition and cognitive offloading</a>
+<a href="../projects/metacognition.html" class="no-external-icon">Metacognition and cognitive offloading</a>
 </h3>
-<div class="delink listing-description"><a href="../projects/metacognition.html" class="no-external">
+<div class="listing-description">
+<a href="../projects/metacognition.html" class="no-external-icon">
 Cognitive offloading involves using external actions, like writing down information, to ease internal processing demands. In the current series of experiments, we…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../projects/metacognition.html" class="no-external">
-</a>
+
 </div>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-<!-- ## Recent Publications -->
-<!-- ::: {#recent-publications} -->
-<!-- ::: -->
 </section>
-<section id="talks" class="level2">
-<h2 class="anchored" data-anchor-id="talks">Talks</h2>
+<section id="people" class="level2">
+<h2 class="anchored" data-anchor-id="people">People</h2>
+<section id="programme-lead" class="level3">
+<h3 class="anchored" data-anchor-id="programme-lead">Programme Lead</h3>
+<div id="listing-programme-lead" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1798022997849" data-listing-reading-time-sort="1" data-listing-word-count-sort="70">
+<a href="../people/srdan/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/srdan.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Srdan Medimorec
+</h5>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="doctoral-researchers" class="level3">
+<h3 class="anchored" data-anchor-id="doctoral-researchers">Doctoral Researchers</h3>
+<div id="listing-doctoral-researchers" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1798022997849" data-listing-reading-time-sort="1" data-listing-word-count-sort="94">
+<a href="../people/lorraine_temple.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/lorraine_temple.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Lorraine Temple
+</h5>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="alumni" class="level3">
+<h3 class="anchored" data-anchor-id="alumni">Alumni</h3>
+<div id="listing-alumni" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797760453109" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+<a href="../people/lisa.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/lisa.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Lisa Cassidy
+</h5>
+<div class="card-text listing-description">
+Lisa worked as a volunteer researcher across a number of lab studies. Her main goals are to work as a researcher in neuro/cognitive psychology fields, and contribute…
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+</section>
+<section id="talks-and-events" class="level2">
+<h2 class="anchored" data-anchor-id="talks-and-events">Talks and Events</h2>
 <div id="listing-talks" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-categories="Y29uZmVyZW5jZXMlMkNwb3N0ZXJzJTJDdGFsa3M=" data-listing-file-modified-sort="1776847687000" data-listing-reading-time-sort="1" data-listing-word-count-sort="134">
-<div class="thumbnail"><a href="../events/csbbcs26.html" class="no-external">
+<div class="thumbnail"><a href="../events/csbbcs26.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/csbbcs_logo.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../events/csbbcs26.html" class="no-external">MIND Lab @ Canadian Society for Brain, Behaviour and Cognitive Science 2026</a>
+<a href="../events/csbbcs26.html" class="no-external-icon">MIND Lab @ Canadian Society for Brain, Behaviour and Cognitive Science 2026</a>
 </h3>
-<div class="delink listing-description"><a href="../events/csbbcs26.html" class="no-external">
+<div class="listing-description">
+<a href="../events/csbbcs26.html" class="no-external-icon">
 The MIND Lab is excited to announce our participation in the upcoming Canadian Society for Brain, Behaviour and Cognitive Science (CSBBS) conference, taking place from June…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../events/csbbcs26.html" class="no-external">
+<a href="../events/csbbcs26.html" class="no-external-icon">
 <div class="metadata-value listing-event-date">
 2026-06-01
 </div>
@@ -390,47 +489,24 @@ Centre for Integrative and Applied Neuroscience, York University, Toronto
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="Y29uZmVyZW5jZXMlMkNwb3N0ZXJzJTJDdGFsa3M=" data-listing-date-sort="1750719600000" data-listing-file-modified-sort="1780413786000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="104">
-<div class="thumbnail"><a href="../events/tu_research_fair.html" class="no-external">
-
-<img loading="lazy" src="../images/poster1.png" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../events/tu_research_fair.html" class="no-external">MIND Lab @ Teesside University Research Fair</a>
-</h3>
-<div class="delink listing-description"><a href="../events/tu_research_fair.html" class="no-external">
-This event is part of the Teesside University Research Fair, showcasing research and impact in creative ways and explore research happening at Teesside and with our…
-</a></div>
-</div>
-<div class="metadata">
-<a href="../events/tu_research_fair.html" class="no-external">
-<div class="metadata-value listing-event-date">
-2025-06-24
-</div>
-<div class="metadata-value listing-event-location">
-The Hub exhibition space, SU Building
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="dGFsa3M=" data-listing-file-modified-sort="1770998917000" data-listing-reading-time-sort="2" data-listing-word-count-sort="228">
-<div class="thumbnail"><a href="../events/kw_talk_26.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="dGFsa3M=" data-listing-file-modified-sort="1770998917000" data-listing-reading-time-sort="2" data-listing-word-count-sort="228">
+<div class="thumbnail"><a href="../events/kw_talk_26.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/katherine.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../events/kw_talk_26.html" class="no-external">Research Talk: “Children’s treatment of accent variation” | Prof.&nbsp;Katherine White (University of Waterloo, Canada)</a>
+<a href="../events/kw_talk_26.html" class="no-external-icon">Research Talk: “Children’s treatment of accent variation” | Prof.&nbsp;Katherine White (University of Waterloo, Canada)</a>
 </h3>
-<div class="delink listing-description"><a href="../events/kw_talk_26.html" class="no-external">
+<div class="listing-description">
+<a href="../events/kw_talk_26.html" class="no-external-icon">
 We are delighted to welcome Prof.&nbsp;Katherine White from the University of Waterloo, Canada, who will be giving a talk on “Children’s treatment of accent variation” on 25th…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../events/kw_talk_26.html" class="no-external">
+<a href="../events/kw_talk_26.html" class="no-external-icon">
 <div class="metadata-value listing-event-date">
 2026-02-25
 </div>
@@ -440,22 +516,24 @@ CL1.07 Themis Building, Teesside University / Online
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="dGFsa3M=" data-listing-file-modified-sort="1762700118000" data-listing-reading-time-sort="1" data-listing-word-count-sort="190">
-<div class="thumbnail"><a href="../events/srdan_talk_25.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="dGFsa3M=" data-listing-file-modified-sort="1762700118000" data-listing-reading-time-sort="1" data-listing-word-count-sort="190">
+<div class="thumbnail"><a href="../events/srdan_talk_25.html" class="no-external-icon">
 
 <img loading="lazy" src="../images/srdan_talk2.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../events/srdan_talk_25.html" class="no-external">Research Talk: The Language of Learning: Linguistic Characteristics of Lectures and Their Impact on Memory.</a>
+<a href="../events/srdan_talk_25.html" class="no-external-icon">Research Talk: The Language of Learning: Linguistic Characteristics of Lectures and Their Impact on Memory.</a>
 </h3>
-<div class="delink listing-description"><a href="../events/srdan_talk_25.html" class="no-external">
+<div class="listing-description">
+<a href="../events/srdan_talk_25.html" class="no-external-icon">
 Dr Srdan Medimorec will be giving a research talk titled “The Language of Learning: Linguistic Characteristics of Lectures and Their Impact on Memory” on October 29, 2025…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../events/srdan_talk_25.html" class="no-external">
+<a href="../events/srdan_talk_25.html" class="no-external-icon">
 <div class="metadata-value listing-event-date">
 2025-10-29
 </div>
@@ -465,32 +543,32 @@ CL2.02 Themis Building, Teesside University
 </a>
 </div>
 </div>
+<div class="quarto-post image-right" data-index="3" data-categories="Y29uZmVyZW5jZXMlMkNwb3N0ZXJzJTJDdGFsa3M=" data-listing-date-sort="1750719600000" data-listing-file-modified-sort="1780413786000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="104">
+<div class="thumbnail"><a href="../events/tu_research_fair.html" class="no-external-icon">
+
+<img loading="lazy" src="../images/poster1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../events/tu_research_fair.html" class="no-external-icon">MIND Lab @ Teesside University Research Fair</a>
+</h3>
+<div class="listing-description">
+<a href="../events/tu_research_fair.html" class="no-external-icon">
+This event is part of the Teesside University Research Fair, showcasing research and impact in creative ways and explore research happening at Teesside and with our…
+</a>
 </div>
-<div class="listing-no-matching d-none">No matching items</div>
 </div>
-<!-- ## Doctoral Students -->
-<!-- ::: {#doctoral-researchers} -->
-<!-- ::: -->
-<!-- ## Research Associates -->
-<!-- ::: {#ra} -->
-<!-- ::: -->
-</section>
-<section id="lab-members-involved-in-this-research-programme" class="level2">
-<h2 class="anchored" data-anchor-id="lab-members-involved-in-this-research-programme">Lab members involved in this research programme</h2>
-<div id="listing-lab-members" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1762699152000" data-listing-reading-time-sort="1" data-listing-word-count-sort="28">
-<a href="../people/lisa.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../images/lisa.jpg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Lisa Cassidy
-</h5>
+<div class="metadata">
+<a href="../events/tu_research_fair.html" class="no-external-icon">
+<div class="metadata-value listing-event-date">
+2025-06-24
 </div>
-</div></a>
+<div class="metadata-value listing-event-location">
+The Hub exhibition space, SU Building
+</div>
+</a>
+</div>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
@@ -501,7 +579,7 @@ Lisa Cassidy
 </section>
 
 <div class="nav-footer">
-<a href="../about.html">The Wilson-Medimorec MIND Research Lab</a>
+<a href="../about.html">The Wilson-Medimorec MIND Research Lab</a> · <a href="../info/lab_manual.html">Lab Manual</a> · <a href="../info/lab_schedule.html">Lab Schedule</a> · <a href="../recruitment/index.html">Research Participation</a>
 </div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -581,7 +659,8 @@ Lisa Cassidy
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -590,8 +669,69 @@ Lisa Cassidy
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -605,6 +745,7 @@ Lisa Cassidy
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -767,44 +908,54 @@ Lisa Cassidy
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -902,6 +1053,9 @@ Lisa Cassidy
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

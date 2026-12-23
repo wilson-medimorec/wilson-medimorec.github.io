@@ -4,14 +4,6 @@ image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Gambling_chips.jpg"
 sidebar: false
 toc: true
 listing:
-  - id: lab-members
-    contents: "../people/*qmd"
-    type: grid
-    fields: [image, title]
-    include:
-      programme: gambling
-    exclude:
-      role: [doctoral, alumni]
   - id: gambling-projects
     contents: "../projects/**"
     type: default
@@ -20,26 +12,31 @@ listing:
     include:
       programme: gambling
       categories: project
+  - id: programme-lead
+    contents: "../people/**"
+    type: grid
+    fields: [image, title]
+    include:
+      programme: gambling
+      role: director
   - id: doctoral-researchers
-    contents: "../people/*qmd"
+    contents: "../people/**"
     type: grid
     fields: [image, title]
     include:
       programme: gambling
       role: doctoral
   - id: alumni
-    contents: "../people/*qmd"
+    contents: "../people/**"
     type: grid
     fields: [image, title, description]
     include:
       programme: gambling
       role: alumni
-  - id: recent-publications
-    contents: "../publications/*qmd"
-    type: default
-    sort: "date desc"
-    fields: [image, title, journal_name, subtitle]
-    #template: "../templates/new_default.ejs"
+  - id: news
+    contents: "../news/*qmd"
+    sort: "news-date desc"
+    fields: [news-date, image, title, description]
     include:
       programme: gambling
   - id: events
@@ -48,20 +45,13 @@ listing:
     fields: [event-date, event-location, image, title, description]
     include:
       programme: gambling
-    # categories: talks
-  - id: news
-    contents: "../news/*qmd"
-    sort: "news-date desc"
-    fields: [news-date, image, title, description]
+  - id: recent-publications
+    contents: "../publications/*qmd"
+    type: default
+    sort: "date desc"
+    fields: [title, journal_name, subtitle]
     include:
       programme: gambling
-  # - id: gambling-studies
-  #   contents: "../studies/*qmd"
-  #   type: default
-  #   fields: [status, image, title, description]
-  #   include:
-  #     programme: gambling
-  #     categories: study
 ---
 
 [![](https://img.shields.io/badge/OSF-z5ky8-green)](https://osf.io/z5ky8/)
@@ -81,42 +71,41 @@ This programme adopts a multi-dimensional approach to gambling harms. Our struct
 ![](../images/gambling_research_prog1.png)
 
 
-## Projects
+## Funded Projects
 
 ::: {#gambling-projects}
 :::
 
-<!-- ## Researchers -->
+## People
 
-<!-- ::: {#lab-members} -->
-<!-- ::: -->
+### Programme Lead
 
-## Doctoral Researchers
+::: {#programme-lead}
+:::
+
+### Doctoral Researchers
 
 ::: {#doctoral-researchers}
 :::
 
+### Alumni
 
-
-## Recent Publications
-
-::: {#recent-publications}
+::: {#alumni}
 :::
-
 
 ## News
 
 ::: {#news}
 :::
 
-## Events
+## Recent Talks and Events
 
 ::: {#events}
 :::
 
+::: {.mind-selected-publications}
+## Selected Publications
 
-## Alumni
-
-::: {#alumni}
+::: {#recent-publications}
 :::
-
+:::

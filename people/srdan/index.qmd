@@ -2,12 +2,17 @@
 title: "Srdan Medimorec"
 image: "../../images/srdan.jpg"
 role: director
+programme: [langlearn]
 project: [accent, metacognition, afsg_sport]
 about: 
   template: trestles
   image: "../../images/srdan.jpg"
   image-width: 10em
   image-shape: round
+  links:
+    - icon: google
+      text: Google Scholar
+      href: https://scholar.google.com/citations?hl=en&user=2L5qQlIAAAAJ
 ---
 
 My research program is focused on investigating metacognition (the way people think about their own minds) and implicit learning (learning that takes place without awareness and explicit instructions). I am also interested in the effects of individual differences and contextual factors on language processing. Much of my research is experimental and lab-based. The experiments that we conduct in the MIND lab are computer-based cognition, language processing, memory, and learning studies.

@@ -2,94 +2,100 @@
 title: "Welcome to the Lab"
 page-navigation: false
 listing:
+  - id: funded-projects
+    contents: "projects/**"
+    type: default
+    sort: "date desc"
+    fields: [image, title, description, funder]
+    include:
+      categories: funding
+    exclude:
+      categories: news
+  - id: news
+    contents: "news/*qmd"
+    type: grid
+    sort: "news-date desc"
+    max-items: 3
+    fields: [image, title, description]
+    include:
+      categories: [news]
   - id: events
     contents: "events/*qmd"
     type: default
     sort: "event-date desc"
-    fields: [event-date, event-location, image, title, description]
     max-items: 3
-  - id: news
-    sort: "news-date desc"
-    contents: "/"
-    include:
-      categories: [news]
-    type: grid
-    fields: [image, title, description]
+    fields: [event-date, event-location, image, title, description]
 
 ---
 
-<style>
-.column {
-  /* border: 1px solid #ddd; */
-  padding: 1em;
-  border-radius: 5px;
-  /* 1. Make this column a flex container */
-  display: flex;
+The Wilson-Medimorec MIND Research Lab is a [collaborative research group](about.qmd) co-led by Dr Christopher Wilson and Dr Srdan Medimorec, who are based in the Department of Psychology at Teesside University. The lab’s work is organised into two primary research streams, each led by a Principal Investigator.
 
-  /* 2. Stack its children vertically */
-  flex-direction: column;
+::: {.mind-programme-grid}
+::: {.mind-programme-card}
 
-  /* 3. Center the children horizontally */
-  align-items: center;
+### The Cognitive Neuroscience of Risk & Gambling Harms.
 
-  /* 4. Center the children vertically */
-  justify-content: center; 
+::: {.mind-programme-lead}
+Lead PI: [Dr Christopher Wilson](people/chris/index.qmd)
+:::
 
-  /* 5. (Optional) Also center any text inside the children */
-  text-align: center;
-}
-
-.column + .column {
-  /* This adds the 1px solid grey vertical line */
-  border-left: 1px solid #ddd;
-
-  /* This adds some space between the line and the content 
-  padding-left: 1em; */
-}
-</style>
-
-The Wilson-Medimorec MIND Research Lab is a [collaborative research group](https://www.themindlabresearch.org/about.html) co-led by Dr Christopher Wilson and Dr Srdan Medimorec, who are based in the Department of Psychology at Teesside University. The lab’s work is organised into two primary research streams, each led by a Principal Investigator.
-
-::: columns
-::: {.column width="50%"}
-
-
-**The Cognitive Neuroscience of Risk & Gambling Harms.**
+A multi-dimensional, cognitive neuroscience approach to gambling harms. Our structural-interactive view rejects the narrative that gambling harms are a failure of individual responsibility, and recognises that product design and the wider commercial environment are designed to exploit individual psychological vulnerabilities.
 
 [Learn more about gambling research here](research/gambling.qmd){.btn .btn-success}
 
 :::
-::: {.column width="50%"}
+::: {.mind-programme-card}
 
+### Language, meta-cognition, implicit learning.
 
+::: {.mind-programme-lead}
+Lead PI: [Dr Srdan Medimorec](people/srdan/index.qmd)
+:::
 
-**Language, meta-cognition, implicit learning.** 
+How people monitor and manage their own cognitive resources, and those of others, in learning, language and communication. Current lab projects examine cognitive offloading and how listeners process non-native-accented speech.
 
 [Learn more about language and learning research here](research/langlearn.qmd){.btn .btn-success}
 
 :::
 :::
 
-
 We use a range of methods, including functional near-infrared spectroscopy (fNIRS), eye-tracking, and virtual reality, to study these processes in both healthy and clinical populations.
+
+::: {.mind-section}
+## The lab environment
+
+The lab brings together lab leads, doctoral researchers, research associates and interns. Lab members follow a structured programme of [research training](training/index.qmd), including training badges covering fNIRS, eye-tracking, experimental programming, analysis in R, and open science practices (OSF, GitHub, Zotero, jsPsych). Our [methods and software](tools/index.qmd), including the open-source `cobifnirs` R package, support transparent, replicable research across both programmes, using methods including fNIRS, eye-tracking, and virtual reality in healthy and clinical populations.
+
+See [People](people/index.qmd) for current lab members and alumni.
 
 ::: {.callout}
 ## Joining the lab
 
-If you are interested in joining the lab, the fist step is reading the [Lab Manual](info/lab_manual.html). This will give you an overview of the lab's research, methods, and culture.
-
+If you are interested in joining the lab, the first step is reading the [Lab Manual](info/lab_manual.html). This will give you an overview of the lab’s research, methods, and culture.
+:::
 :::
 
+::: {.mind-section}
+## Recent Funded Projects
+
+::: {#funded-projects}
+:::
+:::
+
+::: {.mind-section}
 ## Lab News
 
 ::: {#news}
 :::
 
+[All lab news](news/index.qmd)
+:::
+
+::: {.mind-section}
 ## Upcoming Events
 
 The full lab meeting and event schedule can be found on the [Lab Schedule](info/lab_schedule.html) page.
 
 ::: {#events}
 :::
-
-
+:::

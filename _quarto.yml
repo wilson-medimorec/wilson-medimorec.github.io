@@ -4,30 +4,22 @@ project:
   resources: 
     - "CNAME"
 website:
-  body-footer: "<div class='nav-footer'>[The Wilson-Medimorec MIND Research Lab](/about.qmd)</div>"
-  announcement: 
-    icon: info-circle
-    dismissable: true
-    content: "We are currently recruiting participants for research on campus. Click <a href='/recruitment/index.html'>here</a> to learn more."
-    type: primary
-    position: above-navbar
+  body-footer: "<div class='nav-footer'><a href='/about.qmd'>The Wilson-Medimorec MIND Research Lab</a> · <a href='/info/lab_manual.qmd'>Lab Manual</a> · <a href='/info/lab_schedule.qmd'>Lab Schedule</a> · <a href='/recruitment/index.qmd'>Research Participation</a></div>"
   title: "The MIND Research Lab"
   navbar:
     logo: "images/icon.png"
     left:
       - href: index.qmd
         text: Home
-      - href: info/lab_schedule.qmd
-        text: Events and Meetings
-      - href: info/lab_manual.qmd
-        text: Lab Manual
       - sidebar:research
-      - href: tools/index.qmd
-        text: Tools
       - href: people/
         text: People
       - href: training/index.qmd
         text: Training
+      - href: news/index.qmd
+        text: Lab News
+      - href: about.qmd
+        text: About
       - href: recruitment/index.qmd
         text: Research Participation
         
@@ -42,7 +34,8 @@ website:
          text: Gambling Research Programme
        - href: research/langlearn.qmd
          text: Language Learning and Metacognition Programme
-        
+       - href: tools/index.qmd
+         text: Methods and Tools
         
         
 format:

@@ -2,66 +2,16 @@
   {
     "listing": "/index.html",
     "items": [
-      "/events/gambling_summit.html",
-      "/events/csbbcs26.html",
-      "/events/kw_talk_26.html",
-      "/events/chris_talk_25.html",
-      "/events/srdan_talk_25.html",
-      "/events/tu_research_fair.html",
-      "/events/college_talk.html",
-      "/events/intro_to_fnirs.html",
+      "/projects/afsg_sport/index.html",
+      "/projects/ukri_rer/index.html",
       "/news/zenodo_community.html",
       "/news/gh_research_event_2026.html",
       "/news/research_fair26.html",
       "/news/interns2026.html",
       "/news/cobi_fnirs_0.10.html",
-      "/projects/ukri_rer/ukri_rer.html",
       "/news/2025_review.html",
-      "/publications/wilson2025.html",
       "/news/lab_schedule_sem1.html",
       "/news/tu_research_fair.html",
-      "/projects/afsg_sport/afsg_sport.html"
-    ]
-  },
-  {
-    "listing": "/training/index.html",
-    "items": []
-  },
-  {
-    "listing": "/research/gambling.html",
-    "items": [
-      "/projects/afsg_sport/index.html",
-      "/projects/ukri_rer/index.html",
-      "/people/dawid.html",
-      "/people/ella.html",
-      "/people/ema.html",
-      "/people/alana.html",
-      "/people/davidm.html",
-      "/people/jaya-priya.html",
-      "/publications/wilson2025.html",
-      "/events/gambling_summit.html",
-      "/events/chris_talk_25.html",
-      "/events/tu_research_fair.html",
-      "/news/gh_research_event_2026.html"
-    ]
-  },
-  {
-    "listing": "/projects/afsg_sport/index.html",
-    "items": [
-      "/events/gambling_summit.html",
-      "/events/tu_research_fair.html",
-      "/people/chris/index.html",
-      "/people/lorraine_temple.html",
-      "/people/srdan/index.html"
-    ]
-  },
-  {
-    "listing": "/people/davidm.html",
-    "items": []
-  },
-  {
-    "listing": "/info/lab_schedule.html",
-    "items": [
       "/events/gambling_summit.html",
       "/events/csbbcs26.html",
       "/events/kw_talk_26.html",
@@ -73,8 +23,36 @@
     ]
   },
   {
-    "listing": "/people/alana.html",
+    "listing": "/training/index.html",
     "items": []
+  },
+  {
+    "listing": "/research/langlearn.html",
+    "items": [
+      "/projects/accent.html",
+      "/projects/metacognition.html",
+      "/people/srdan/index.html",
+      "/people/lorraine_temple.html",
+      "/people/lisa.html",
+      "/events/csbbcs26.html",
+      "/events/kw_talk_26.html",
+      "/events/srdan_talk_25.html",
+      "/events/tu_research_fair.html"
+    ]
+  },
+  {
+    "listing": "/projects/ukri_rer/index.html",
+    "items": [
+      "/events/gambling_summit.html",
+      "/people/chris/index.html",
+      "/people/jaya-priya.html"
+    ]
+  },
+  {
+    "listing": "/people/jaya-priya.html",
+    "items": [
+      "/projects/ukri_rer/index.html"
+    ]
   },
   {
     "listing": "/people/index.html",
@@ -95,10 +73,38 @@
     ]
   },
   {
-    "listing": "/people/jaya-priya.html",
+    "listing": "/people/alana.html",
+    "items": []
+  },
+  {
+    "listing": "/info/lab_schedule.html",
     "items": [
-      "/projects/ukri_rer/index.html"
+      "/events/gambling_summit.html",
+      "/events/csbbcs26.html",
+      "/events/kw_talk_26.html",
+      "/events/chris_talk_25.html",
+      "/events/srdan_talk_25.html",
+      "/events/tu_research_fair.html",
+      "/events/college_talk.html",
+      "/events/intro_to_fnirs.html"
     ]
+  },
+  {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/zenodo_community.html",
+      "/news/gh_research_event_2026.html",
+      "/news/research_fair26.html",
+      "/news/interns2026.html",
+      "/news/cobi_fnirs_0.10.html",
+      "/news/2025_review.html",
+      "/news/lab_schedule_sem1.html",
+      "/news/tu_research_fair.html"
+    ]
+  },
+  {
+    "listing": "/people/davidm.html",
+    "items": []
   },
   {
     "listing": "/people/lorraine_temple.html",
@@ -107,23 +113,32 @@
     ]
   },
   {
-    "listing": "/projects/ukri_rer/index.html",
+    "listing": "/projects/afsg_sport/index.html",
     "items": [
       "/events/gambling_summit.html",
+      "/events/tu_research_fair.html",
       "/people/chris/index.html",
-      "/people/jaya-priya.html"
+      "/people/lorraine_temple.html",
+      "/people/srdan/index.html"
     ]
   },
   {
-    "listing": "/research/langlearn.html",
+    "listing": "/research/gambling.html",
     "items": [
-      "/people/lisa.html",
-      "/events/csbbcs26.html",
+      "/projects/afsg_sport/index.html",
+      "/projects/ukri_rer/index.html",
+      "/people/chris/index.html",
+      "/people/dawid.html",
+      "/people/ella.html",
+      "/people/ema.html",
+      "/people/alana.html",
+      "/people/davidm.html",
+      "/people/jaya-priya.html",
+      "/news/gh_research_event_2026.html",
+      "/events/gambling_summit.html",
+      "/events/chris_talk_25.html",
       "/events/tu_research_fair.html",
-      "/events/kw_talk_26.html",
-      "/events/srdan_talk_25.html",
-      "/projects/accent.html",
-      "/projects/metacognition.html"
+      "/publications/wilson2025.html"
     ]
   },
   {
