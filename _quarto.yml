@@ -34,6 +34,8 @@ website:
          text: Gambling Research Programme
        - href: research/langlearn.qmd
          text: Language Learning and Metacognition Programme
+       - href: index.qmd#recent-funded-projects
+         text: Recent Funded Projects
        - href: tools/index.qmd
          text: Methods and Tools
         
