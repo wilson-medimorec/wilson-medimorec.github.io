@@ -25,7 +25,9 @@ about:
 ---
 
 ::: {#hero-heading}
-I am an Associate Professor (Research) in the Department of Psychology at Teesside University. I am a founder and lead of The MIND Lab.
+
+
+I am an Associate Professor (Research) in the Department of Psychology at Teesside University. I am a founder and lead of The MIND Research Lab.
 
 My primary research programme is focused on understanding and reducing gambling-related harm. I apply cognitive neuroscience and neuroeconomic approaches to investigate the real-world factors that influence risky decision-making.
 

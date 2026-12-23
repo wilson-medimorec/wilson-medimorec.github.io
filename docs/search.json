@@ -521,7 +521,11 @@
     "href": "people/chris/index.html",
     "title": "Christopher Wilson",
     "section": "",
+<<<<<<< HEAD
     "text": "I am an Associate Professor (Research) in the Department of Psychology at Teesside University. I am a founder and lead of The MIND Lab.\nMy primary research programme is focused on understanding and reducing gambling-related harm. I apply cognitive neuroscience and neuroeconomic approaches to investigate the real-world factors that influence risky decision-making.\nFurther details of my research programme can be found here: The Cognitive Neuroscience of Gambling Behaviour\nIn the lab, I use fNIRS, Eyetracking, and web-based experimental approaches in this work. I use R for data analysis and jsPsych for coding experiments.\n\n\n\n\nThe Wilson-Medimorec MIND Research Lab · Lab Manual · Lab Schedule · Research Participation"
+=======
+    "text": "I am an Associate Professor (Research) in the Department of Psychology at Teesside University. I am a founder and lead of The MIND Research Lab.\nMy primary research programme is focused on understanding and reducing gambling-related harm. I apply cognitive neuroscience and neuroeconomic approaches to investigate the real-world factors that influence risky decision-making.\nFurther details of my research programme can be found here: The Cognitive Neuroscience of Gambling Behaviour\nIn the lab, I use fNIRS, Eyetracking, and web-based experimental approaches in this work. I use R for data analysis and jsPsych for coding experiments.\n\n\n\n\nThe Wilson-Medimorec MIND Research Lab · Lab Manual · Lab Schedule · Research Participation"
+>>>>>>> 075b3d5 (updated profile url)
   },
   {
     "objectID": "news/zenodo_community.html",
